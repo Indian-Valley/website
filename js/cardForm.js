@@ -2,6 +2,7 @@
 // their part of the page, so it never comes near this website or the server.
 import { html, useEffect, useRef, useState } from './lib/preact.js'
 import { ask } from './server.js'
+import { RESTAURANT } from './settings.js'
 import { useMedia } from './store.js'
 import { Button, Icon, Loading } from './ui.js'
 
@@ -91,6 +92,7 @@ export function CardForm({ total, hidden, onReady }) {
             elements.current = stripe.elements({ mode: 'payment', amount: total, currency: 'gbp', appearance: appearance() })
             const form = elements.current.create('payment', {
                 layout: 'tabs',
+                business: { name: RESTAURANT.name }, // or Apple Pay shows whose Stripe account it is
                 defaultValues: { billingDetails: { address: { country: 'GB' } } },
                 wallets: { link: 'never' } // it asks for more details, to save cards for other websites
             })
