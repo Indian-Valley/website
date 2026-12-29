@@ -1,64 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support — Indian Valley</title>
-  <meta name="description" content="Get help with the Indian Valley app. Contact our support team or find answers to common questions." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Support | Indian Valley</title>
+  <meta name="description" content="Get help with ordering from Indian Valley, here or in the app, and find answers to common questions.">
+  <meta property="og:title" content="Support | Indian Valley">
+  <meta property="og:description" content="Get help with ordering from Indian Valley, here or in the app, and find answers to common questions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://indianvalley.app/support.html">
+  <meta property="og:image" content="https://indianvalley.app/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAFBF7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#252E25" media="(prefers-color-scheme: dark)">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="fonts/shantell-sans-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="js/pages/legal.js"></script>
+  <link rel="modulepreload" href="js/frame.js">
+  <link rel="modulepreload" href="js/basket.js">
+  <link rel="modulepreload" href="js/shop.js">
+  <link rel="modulepreload" href="js/menu.js">
+  <link rel="modulepreload" href="js/spelling.js">
+  <link rel="modulepreload" href="js/server.js">
+  <link rel="modulepreload" href="js/settings.js">
+  <link rel="modulepreload" href="js/storage.js">
+  <link rel="modulepreload" href="js/store.js">
+  <link rel="modulepreload" href="js/lib/preact.js">
+  <link rel="modulepreload" href="js/getTheApp.js">
+  <link rel="modulepreload" href="js/ui.js">
+  <link rel="modulepreload" href="js/lib/icons.js">
+  <link rel="modulepreload" href="js/popups.js">
+  <link rel="modulepreload" href="js/surprises.js">
+  <link rel="modulepreload" href="js/words.js">
+  <link rel="modulepreload" href="js/welcome.js">
 </head>
 <body>
+  <div class="site">
+    <div id="header"></div>
+    <main class="page legal">
+      <article class="card">
+        <div>
+          <p class="eyebrow">Help</p>
+          <h1>Support</h1>
+          <p class="muted">We're here to help with anything you need.</p>
+        </div>
 
-  <div class="legal-page">
-    <div class="ambient-glow glow-top-center"></div>
-
-    <nav class="legal-nav">
-      <a href="index.html" class="legal-nav-brand">← Indian Valley</a>
-    </nav>
-
-    <article class="legal-content">
-      <div class="legal-header">
-        <span class="legal-label">Help</span>
-        <h1>Support</h1>
-        <p class="legal-effective">We're here to help with anything you need.</p>
-      </div>
-
-      <!-- Contact -->
-      <section>
         <h2>Contact Us</h2>
         <p>If your question is about an order you've already placed, please call us, as that's the quickest way to reach the kitchen. For anything else, send us an email. We aim to respond within 24 hours.</p>
-        <div class="contact-block">
+        <div class="contact">
           <p><strong>Phone</strong></p>
           <p><a href="tel:+442083009099">020 8300 9099</a> (every day, 5pm to 10:30pm)</p>
           <p><strong>Email</strong></p>
           <p><a href="mailto:indianvalleyorpington@gmail.com">indianvalleyorpington@gmail.com</a></p>
         </div>
-      </section>
 
-      <!-- FAQs -->
-      <section>
         <h2>Frequently Asked Questions</h2>
 
         <h3>How do I place an order?</h3>
-        <p>Open the app, add dishes from the menu to your basket, and go to checkout. Choose delivery or collection, pick a time, and pay by card or in cash. Anyone can browse the menu, but you'll need a free account to place an order.</p>
+        <p>Open the <a href="menu.html">menu</a> here or in the app, add dishes to your basket, and go to checkout. Choose delivery or collection, pick a time, and pay by card or in cash. You don't need an account to order on this website. The app has free accounts, which earn you points on every order.</p>
 
         <h3>Can I cancel or modify my order?</h3>
-        <p>You can cancel or modify your order until we start preparing it. This can't be done in the app, so please call us on <a href="tel:+442083009099">020 8300 9099</a> as soon as possible. Once preparation has started, changes are no longer possible.</p>
+        <p>You can cancel or modify your order until we start preparing it. This can't be done online, so please call us on <a href="tel:+442083009099">020 8300 9099</a> as soon as possible. Once preparation has started, changes are no longer possible.</p>
 
         <h3>How do I track my order?</h3>
-        <p>Your order appears on the app's Home page, where you can see when it's being prepared, and when it's on its way or ready to collect. If you've turned on notifications for your orders, we'll also send you one when it leaves or is ready.</p>
+        <p>If you ordered in the app, your order appears on its Home page, where you can see when it's being prepared, and when it's on its way or ready to collect. If you've turned on notifications for your orders, we'll also send you one when it leaves or is ready. Orders placed on this website can't be followed online, so please call us if you'd like to know how yours is getting on.</p>
 
         <h3>What payment methods are accepted?</h3>
-        <p>We accept Visa, Mastercard, American Express, Apple Pay, and Google Pay in the app. These payments are processed securely by our payment provider, Stripe. You can also pay in cash when your order is delivered, or when you collect it.</p>
+        <p>We accept Visa, Mastercard, American Express, Apple Pay, and Google Pay, both here and in the app. These payments are processed securely by our payment provider, Stripe. You can also pay in cash when your order is delivered, or when you collect it.</p>
 
         <h3>How does the loyalty programme work?</h3>
-        <p>You earn 10 points for every £1 you spend on food and drink in the app. Every 500 points gets you £5 off an order, and you can choose to use them at checkout. You'll find your points on the Offers page of the app.</p>
+        <p>You earn 10 points for every £1 you spend on food and drink in the app. Every 500 points gets you £5 off an order, and you can choose to use them at checkout. You'll find your points on the Offers page of the app. Orders placed on this website don't earn points.</p>
 
         <h3>I have a food allergy — can I still order?</h3>
-        <p>Please contact us before you order if you have any food allergy or intolerance, as the app doesn't list the allergens in each dish. Add it to the notes at checkout as well, so that the kitchen sees it with your order. Our food is prepared in a kitchen where allergens are present, and cross-contamination may occur.</p>
+        <p>Please contact us before you order if you have any food allergy or intolerance, as our menu doesn't list the allergens in each dish. Add it to the notes at checkout as well, so that the kitchen sees it with your order. Our food is prepared in a kitchen where allergens are present, and cross-contamination may occur.</p>
 
         <h3>How do I update my account details?</h3>
         <p>In the app, go to More and tap your name. There you can change your name, phone number, delivery addresses, and password. Your email address can't be changed in the app, so please contact us if you need a different one.</p>
@@ -68,28 +88,18 @@
 
         <h3>How do I delete my account?</h3>
         <p>In the app, go to More, tap your name, and then "Delete account". If you can't use the app, you can ask us to delete your account and all associated data from our <a href="delete-account.html">Account Deletion</a> page. Requests are processed within 30 days.</p>
-      </section>
 
-      <!-- Reporting issues -->
-      <section>
         <h2>Reporting a Problem</h2>
-        <p>If you experience a technical issue with the app, please include the following when contacting us so we can help you faster:</p>
+        <p>If you experience a technical issue with the app or this website, please include the following when contacting us so we can help you faster:</p>
         <ul>
-          <li>Your device type and operating system version (e.g. iPhone 15, iOS 18).</li>
+          <li>Your device type and operating system version (e.g. iPhone 15, iOS 18), and your browser if it's about this website.</li>
           <li>A brief description of the problem.</li>
           <li>Screenshots or screen recordings, if possible.</li>
-          <li>The email address associated with your account.</li>
+          <li>The email address associated with your account, if you have one.</li>
         </ul>
-      </section>
-    </article>
-
-    <footer>
-      <p>&copy; <span class="js-year"></span> Indian Valley</p>
-    </footer>
+      </article>
+    </main>
+    <div id="footer"></div>
   </div>
-
-  <script>
-    document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
-  </script>
 </body>
 </html>
