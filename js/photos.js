@@ -78,5 +78,5 @@ const PHOTOS = {
 /** The photo of something that goes in the basket, or null if there isn't one. */
 export function photoOf({ id }) {
     const name = PHOTOS[id] ?? PHOTOS[id.split('.')[0]]
-    return name? `images/dishes/${name}.webp` : null
+    return name? `/images/dishes/${name}.webp` : null
 }

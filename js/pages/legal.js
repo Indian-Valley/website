@@ -3,5 +3,5 @@ import { Footer, Header } from '../frame.js'
 import { html, render } from '../lib/preact.js'
 import { Popups } from '../popups.js'
 
-render(html`<${Header}/>`, document.getElementById('header'))
+render(html`<${Header} quiet/>`, document.getElementById('header'))
 render(html`<${Footer}/><${Popups}/>`, document.getElementById('footer'))

@@ -11,7 +11,7 @@ const isIPad = /iPad/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTo
 export const phone = isIPhone || isIPad? 'ios' : /Android/.test(agent)? 'android' : null
 
 /** What to say on a phone or tablet that can't have the app yet. Null on the ones that can, and on a computer. */
-export const appIsSoon = phone && !STORES[phone].launched? `Our ${isIPad? 'iPad' : 'iPhone'} app is coming soon` : null
+export const appIsSoon = phone && !STORES[phone].launched? `Our ${phone === 'android'? 'Android' : isIPad? 'iPad' : 'iPhone'} app is coming soon` : null
 
 export const BENEFITS = [
     ['star-circle', '10 points for every £1', 'Every 500 takes £5 off an order'],
@@ -27,7 +27,7 @@ export const StoreButtons = ({ onFill, class: extra }) => html`
     <div class=${classes('stores', extra)}>
         ${(phone? [phone] : Object.keys(STORES)).map(store => {
             const { name, icon, url, launched } = STORES[store]
-            const words = launched? (store === 'ios'? 'Download on the' : 'Get it on') : 'Coming soon to the'
+            const words = launched? (store === 'ios'? 'Download on the' : 'Get it on') : `Coming soon to${store === 'ios'? ' the' : ''}`
             const content = html`<${Icon} name=${icon} size=${26}/><span><small>${words}</small>${name}</span>`
             const look = classes('store', onFill && 'store-on-fill', !launched && 'store-soon')
             return launched?
@@ -39,7 +39,7 @@ export const StoreButtons = ({ onFill, class: extra }) => html`
 /** For computers: a phone that scans this comes to this website, which takes it to the right store. */
 export const AppCode = () => !phone && html`
     <figure class="code">
-        <img src="images/app-qr.svg" width="120" height="120" alt="QR code for the Indian Valley app"/>
+        <img src="/images/app-qr.svg" width="120" height="120" alt="QR code for the Indian Valley app"/>
         <figcaption>Scan with your phone</figcaption>
     </figure>`
 
@@ -62,7 +62,7 @@ export const AppPanel = () => html`
             <${Benefits}/>
             <div class="app-links"><${AppCode}/><${StoreButtons} onFill/></div>
         </div>
-        <div class="app-phone"><img src="images/app.webp" width="560" height="1217" loading="lazy" alt="The app’s home page, showing an order on its way"/></div>
+        <div class="app-phone"><img src="/images/app.webp" width="560" height="1217" loading="lazy" alt="The app’s home page, showing an order on its way"/></div>
     </section>`
 
 /**

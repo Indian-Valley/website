@@ -80,7 +80,7 @@ const CONFETTI = ['#0F814E', '#E5A93B', '#1187D1', '#DB1F74', '#7B2FF0', '#F0562
 const oneOf = list => list[Math.floor(Math.random() * list.length)]
 const between = (least, most) => least + Math.random() * (most - least)
 
-const drawing = (name, size) => html`<img src=${`images/food/${name}.webp`} width=${size} height=${size} alt=""/>`
+const drawing = (name, size) => html`<img src=${`/images/food/${name}.webp`} width=${size} height=${size} alt=""/>`
 
 const DRAW = {
     food: size => drawing(oneOf(FOOD), size),

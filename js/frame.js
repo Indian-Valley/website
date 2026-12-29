@@ -22,8 +22,8 @@ function Logo() {
     return html`
         <a class="logo" href="./" onClick=${event => { if (isHome) { event.preventDefault(); tapped() } }}>
             <picture>
-                <source srcset="images/logo-wide-dark.webp" media="(prefers-color-scheme: dark)"/>
-                <img src="images/logo-wide.webp" width="240" height="36" alt="Indian Valley"/>
+                <source srcset="/images/logo-wide-dark.webp" media="(prefers-color-scheme: dark)"/>
+                <img src="/images/logo-wide.webp" width="240" height="36" alt="Indian Valley"/>
             </picture>
         </a>`
 }
@@ -36,7 +36,7 @@ function BasketButton() {
         <//>`
 }
 
-/** `quiet` is for checkout: only the logo and a way to call, so that nothing gets in the way of ordering. */
+/** `quiet` is only the logo and a way to call: for checkout, so that nothing gets in the way of ordering, and for the pages outside of it. */
 export function Header({ quiet }) {
     const [open, setOpen] = useState(false)
     return html`
@@ -59,14 +59,14 @@ export function Header({ quiet }) {
                                 <${AppLink}>${link => html`<${Row} icon="cellphone" title="Get the app" subtitle=${ABOUT_APP} external ...${link}/>`}<//>`}
                             <${Row} icon="phone-outline" title="Call us" subtitle=${RESTAURANT.phone} href=${PHONE_LINK} external/>
                             <${Row} icon="map-marker-outline" title="Find us" subtitle=${`${RESTAURANT.street}, ${RESTAURANT.town}`} href=${RESTAURANT.map} external/>
-                            <${Row} icon="information-outline" title="Support" href="support.html"/>
+                            <${Row} icon="information-outline" title="Support" href="/support.html"/>
                         </nav>
                     <//>`}
             </div>
         </header>`
 }
 
-const LEGAL = [['support.html', 'Support'], ['terms.html', 'Terms and conditions'], ['privacy.html', 'Privacy policy'], ['delete-account.html', 'Delete your account']]
+export const LEGAL = [['/support.html', 'Support'], ['/terms.html', 'Terms and conditions'], ['/privacy.html', 'Privacy policy'], ['/delete-account.html', 'Delete your account']]
 
 export function Footer() {
     const tapped = useSecretTaps(tellSecret, 7)

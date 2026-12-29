@@ -25,7 +25,7 @@ const FOOD = ['curry', 'naan', 'rice', 'tandoori', 'masala', 'drink']
 const ANGLES = [215, 165, 121, 60, 13, 324] // degrees clockwise from the right, leaving the top free
 
 /** The logo on a photo that ends in a curve, with plates of food floating around it. */
-function Picture() {
+export function Picture() {
     const tapped = useSecretTaps(rainFood)
     return html`
         <div class="welcome-picture">
@@ -33,9 +33,9 @@ function Picture() {
             <div class="welcome-logo" onClick=${tapped}>
                 ${FOOD.map((food, i) => html`
                     <span key=${food} class="plate" style=${`--x: ${Math.cos(ANGLES[i] * Math.PI / 180)}; --y: ${Math.sin(ANGLES[i] * Math.PI / 180)}; --i: ${i}`}>
-                        <img src=${`images/food/${food}.webp`} width="36" height="36" alt=""/>
+                        <img src=${`/images/food/${food}.webp`} width="36" height="36" alt=""/>
                     </span>`)}
-                <img class="welcome-mark" src="images/logo.webp" width="230" height="230" alt="Indian Valley"/>
+                <img class="welcome-mark" src="/images/logo.webp" width="230" height="230" alt="Indian Valley"/>
             </div>
         </div>`
 }
@@ -44,7 +44,7 @@ const COUNTDOWN = 5 // seconds
 
 /**
  * Opens the app's page in the App Store or on Google Play after a few seconds. `onStay` is called if they'd
- * rather order in the browser. Coming back from the store doesn't send them there again.
+ * rather order in the browser, and without it they can't. Coming back from the store doesn't send them there again.
  */
 export function OfferApp({ onStay }) {
     const { name, icon, url } = STORES[phone]
@@ -81,9 +81,9 @@ export function OfferApp({ onStay }) {
                 </ul>
                 <div class="stack">
                     <${Button} href=${url} icon=${icon} title=${`Open ${phone === 'ios'? 'the App Store' : name}`} onClick=${openStore}/>
-                    <${Button} variant="soft" title="Stay in the browser" onClick=${stay}/>
+                    ${onStay && html`<${Button} variant="soft" title="Stay in the browser" onClick=${stay}/>`}
                 </div>
-                <p class="small">${seconds === null? 'You can order here too, without an account.' : `Opening ${phone === 'ios'? 'the App Store' : name} in ${seconds}…`}</p>
+                <p class="small">${seconds === null? onStay && 'You can order here too, without an account.' : `Opening ${phone === 'ios'? 'the App Store' : name} in ${seconds}…`}</p>
             </div>
         </main>`
 }
@@ -98,7 +98,7 @@ export function AppIsSoon() {
     return open && html`
         <aside class="soon">
             <div class="soon-row page">
-                <img src="images/logo.webp" width="44" height="44" alt=""/>
+                <img src="/images/logo.webp" width="44" height="44" alt=""/>
                 <span class="fill"><span class="label">${appIsSoon}</span><span class="small">Until then, you can order here</span></span>
                 <${IconButton} name="close" label="Close" size=${32} onClick=${close}/>
             </div>

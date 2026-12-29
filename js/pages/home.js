@@ -56,7 +56,7 @@ function Hero() {
                     const [first, second] = puns[i] ?? [lead, punch]
                     return html`
                         <div class="slide" key=${photo} aria-hidden=${i !== index}>
-                            <img src=${`images/slides/${photo}-800.webp`} srcset=${`images/slides/${photo}-800.webp 800w, images/slides/${photo}-1190.webp 1190w`}
+                            <img src=${`/images/slides/${photo}-800.webp`} srcset=${`/images/slides/${photo}-800.webp 800w, /images/slides/${photo}-1190.webp 1190w`}
                                  sizes="(min-width: 600px) 54vw, 100vw" alt="" loading=${i === 0? 'eager' : 'lazy'} fetchpriority=${i === 0? 'high' : undefined}/>
                             <div class="slide-words" onClick=${() => tellPun(i)}>
                                 <p key=${second} class=${puns[i] && 'pop'} style=${`--letters: ${second.length}`}>
@@ -168,7 +168,7 @@ function Favourites() {
 
 const VisitUs = () => html`
     <section class="card visit">
-        <img src="images/restaurant-700.webp" srcset="images/restaurant-700.webp 700w, images/restaurant-1200.webp 1200w" sizes="(min-width: 700px) 45vw, 100vw"
+        <img src="/images/restaurant-700.webp" srcset="/images/restaurant-700.webp 700w, /images/restaurant-1200.webp 1200w" sizes="(min-width: 700px) 45vw, 100vw"
              width="1200" height="800" loading="lazy" alt="The front of the restaurant"/>
         <div>
             <div class="visit-words">

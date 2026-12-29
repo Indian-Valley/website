@@ -1,15 +1,15 @@
 // The settings for the whole website.
 
 /**
- * Where to get the app. Phones with a store where it's `launched` are taken there, unless they'd rather stay
- * here. The others are told that it's coming soon: set `launched` to true once Apple has let it in.
+ * Where to get the app. Phones with a store where it's `launched` are taken there. The others are told that it's
+ * coming soon. Android's app is on Google Play already, but it's off too until the restaurant can print orders.
  */
 export const STORES = {
     android: {
         name: 'Google Play',
         icon: 'google-play',
         url: 'https://play.google.com/store/apps/details?id=com.nexacommerceapps.indianvalley',
-        launched: true
+        launched: false
     },
     ios: {
         name: 'App Store',

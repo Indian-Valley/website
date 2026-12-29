@@ -645,6 +645,10 @@ span > .label, span > .small { display: block; }
 .welcome-list { display: grid; gap: 10px; text-align: left; }
 .welcome-list li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
 .welcome-list .icon { color: var(--accent); }
+.welcome-stores { justify-content: center; }
+.welcome-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; padding: 0 24px max(24px, env(safe-area-inset-bottom)); }
+.welcome-links a { padding-block: 6px; }
+@media (min-width: 900px) { .welcome-photo { background-image: linear-gradient(rgba(18, 34, 12, .72), rgba(18, 34, 12, .5)), url('images/menu-banner-1600.webp'); } }
 
 /* ── Home ── */
 

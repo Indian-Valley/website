@@ -363,8 +363,8 @@ function Checkout({ shop, lines, stage, setStage, onPlaced }) {
                 <//>
 
                 <p class="small terms">
-                    By ordering you agree to our <a href="terms.html" target="_blank">terms and conditions</a>.
-                    Our <a href="privacy.html" target="_blank">privacy policy</a> says what we do with your details.
+                    By ordering you agree to our <a href="/terms.html" target="_blank">terms and conditions</a>.
+                    Our <a href="/privacy.html" target="_blank">privacy policy</a> says what we do with your details.
                 </p>
             </form>
 
